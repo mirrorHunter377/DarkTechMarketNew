@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarkNet Market :: Simulación CTF</title>
+    <link rel="stylesheet" href="/frontend/style.css">
+    <link rel="stylesheet" href="/frontend/dark-theme.css">
+    <link href="/frontend/assets/images/" rel="preload" as="font" type="font/woff2" crossorigin>
+    <title>Perfil de GhostProxy66 :: DarkNet Market</title>
+    <style>
+      body {
+            background-color: #121212;
+            color: #e0e0e0;
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 20px;
+        }
+        .profile-sidebar {
+            background-color: #1e1e1e;
+            border-radius: 5px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        .profile-main {
+            background-color: #1e1e1e;
+            border-radius: 5px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        .profile-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 20px;
+        }
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid #444;
+            margin-right: 20px;
+        }
+        .user-info h1 {
+            margin: 0;
+            color: #fff;
+        }
+        .user-title {
+            color: #000000;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+        .user-stats {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        .stat {
+            background-color: #252525;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+        .rating {
+            color: #FFD700;
+        }
+        .section {
+            margin-bottom: 25px;
+        }
+        .section h2 {
+            border-bottom: 1px solid #333;
+            padding-bottom: 5px;
+            color: #fffb00;
+        }
+        .contact-methods {
+            list-style: none;
+            padding: 0;
+        }
+        .contact-methods li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .contact-icon {
+            margin-right: 10px;
+            color: #777;
+        }
+        .sales-list {
+            list-style: none;
+            padding: 0;
+        }
+        .sale-item {
+            background-color: #252525;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        .sale-title {
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 5px;
+        }
+        .sale-meta {
+            font-size: 0.8em;
+            color: #999;
+            display: flex;
+            gap: 15px;
+        }
+        .tag {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 0.7em;
+            font-weight: bold;
+        }
+        .tag.nuclear {
+            background-color: #f44336;
+            color: white;
+        }
+        .tag.premium {
+            background-color: #FFD700;
+            color: black;
+        }
+        .verification-badge {
+            color: #4CAF50;
+            font-size: 0.9em;
+            margin-left: 5px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 3px;
+            margin-right: 10px;
+            font-size: 0.9em;
+        }
+        .btn-contact {
+            background-color: #000000;
+        }
+        .btn-warning {
+            background-color: #f44336;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="profile-sidebar">
+            <div class="user-card">
+                <img src="/assets/images/DataVendor.jpg" alt="DataVendor" class="avatar">
+                <h1>DataVendor</h1>
+                <div class="user-title">Vendedor Verificado <span class="verification-badge">✓</span></div>
+                
+                <div class="user-stats">
+                    <div class="stat">⭐ 4.8/5.0</div>
+                    <div class="stat">107 posts</div>
+                    <div class="stat">82 ventas</div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Información de contacto</h2>
+                <ul class="contact-methods">
+                    <li>
+                        <span class="contact-icon">✉</span>
+                        <span>dontito@protonmail.com</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">🔒</span>
+                        <span>PGP: -----BEGIN PGP PUBLIC KEY BLOCK-----
+Version: Keybase OpenPGP v1.0.0
+Comment: https://keybase.io/crypto
+
+xo0EaJvDgAEEAO+MPRdxtRl+0MsK7+lO1VxJFVHUm1nbQRirbNaIc/uhsHqz+fy2
+QKbSlNxO11ldqwM7rtRIZ3ra4L8LQq3PcI5MbDamOKA6YhyGAJa9TsLDj5yEdgC0
+DoeP/Q2O+wT6S3CwQWKuywiPKlpjWMXlNoR3uERfR87+R6MEVRKKcvDVABEBAAHN
+I0RhdGFWZW5kb3IgPHlhcmV0aTkyNTdAZG9zb25leC5jb20+wq0EEwEKABcFAmib
+w4ACGy8DCwkHAxUKCAIeAQIXgAAKCRDN/OhRUe/4sUd9A/9ApW27Bbfr5QXnRWRT
+TCjWaV5I6M1zOqpIDUI82/9RMhy9TNyPXv8t6AD+RJ4HhUJEyilHhnNvICNtPT0N
+ipWkKR3tEZbi9OdXoAvYstscK0C+gH/hhDJWkNJCQAGvauioOCK2iU6g92gvMoL2
+LFRkd7gNn8CF8PZvp0sxknTlfM6NBGibw4ABBACxheg26lSSSu6g4l6/hKlVFGdQ
+Bclw5S5RO2p2bPYVtGnUb2e/zNaAw1BydBRePXZ8LdDd7X9awaY49qbFXvIWNQT+
+UTQBzp0a2yRTzWkvWJtcVYAvQ3ovUm8majxUhX6zpNB/xSew2FffKHiHPY6MY1L+
+GjI4Nis+U9NWzRvF2wARAQABwsCDBBgBCgAPBQJom8OABQkPCZwAAhsuAKgJEM38
+6FFR7/ixnSAEGQEKAAYFAmibw4AACgkQW575AgBdADu3pAP/Qob82TN/9wn5NoTB
+7SZTuZfw6vHSWFt8Z9dgoPKPAJuXLeaYP4DxbS+GzTkr0WJ3FG27YnA30frH+TJ3
+2ZY9/oO4g1YVDrZ03n0uC/MejFdFy9RslctGXD+xO7lzcEEJNirGQNURQZ6h42v0
+JYTcClFYA8vy3T3aFxdTxgHr/sqX3wP8DHUpKSOk32wQsHhuUM6grBNxSSa0TX9d
+dLw1YHfzlvLTwPKhKsOjQxeJs9IlTRcr5MZRRiH9kqJos/u7JVO1Efzi2XqvHX8e
+vw2G3DEpz+sEanYRIHKvfd/sZMjyT8boReX2b+wmo4ntax6cO7IFMXYD0QiSZwfM
+974utkLiJo3OjQRom8OAAQQAyq44gIdcdsPwjFI+MelUgGEsdD3z+1N467Ssn9Uh
+9ariooQPjTha8DoDknDLkfKYn9uW9RJ/Qt3Fo2hlA4HQBShGqOoQrqN/61LUq59b
+o0O8Gxlf7GWPDt2kxmX2eHy3blEnSJeQr72OGL9ZxNSKcnSlHwBB/pidlygtlb/5
+DB0AEQEAAcLAgwQYAQoADwUCaJvDgAUJDwmcAAIbLgCoCRDN/OhRUe/4sZ0gBBkB
+CgAGBQJom8OAAAoJEE6n46B8G9jQxbMD/3Ys+9jbv1TVpOd25LJnz971EEGIfU6T
+XCfH6Ks56E1HpUF75OZmIrmPskoobAgiSvJ8nI/U6AmxS+hlKYGCIzVyw/zYyi+9
+lrVtceqg1khXLYGWuA1quVoXDCTYcDTPGXpfd8onqVf5umrCStXim9WFmex6fp7l
+Xmux60T8yGDxW00D/jjXem01YN4j/f04HWQlw5I2oCYuS+yDCZ0WAcFOZg3pnVxs
+TsjCrM76Uvc6ezCa2981Yw8pLnrZscp/34bY9aANqZHyJLh34xHqY+xFaVq93SzF
+E23rq5G3tx/1ihEv8q59oTZWagfUupyf5Ej7PoMoSG01S1INZ9Sire/lfUVh
+=SF22
+-----END PGP PUBLIC KEY BLOCK-----
+</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Métodos de pago</h2>
+                <ul class="contact-methods">
+                    <li>Bitcoin (BTC)</li>
+                    <li>Monero (XMR)</li>
+                    <li>Transferencia bancaria</li>
+                    <li>Western Union</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Reglas</h2>
+                <ul>
+                    <li>No reembolsos</li>
+                    <li>Pago por adelantado</li>
+                    <li>Comunicación cifrada</li>
+                    <li>No preguntar por fuentes</li>
+                </ul>
+            </div>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="profile-main">
+            <div class="profile-header">
+                <h1>Perfil de DataVendor</h1>
+            </div>
+            
+            <div class="section">
+                <h2>Acerca de mí</h2>
+                <p>Vendedor especializado en base de datos filtradas, documentos clasificados, cobolist, DNI, pasaporte.</p>
+                <p>Mis productos son verificados y garantizados. Solo trato con clientes serios.</p>
+                <img src="/assets/images/datos/1.png" alt="DataVendor" class="">
+                <img src="/assets/images/datos/2.png" alt="DataVendor" class="">
+                <img src="/assets/images/datos/3.png" alt="DataVendor" class="">
+                <img src="/assets/images/datos/4.png" alt="DataVendor" class="">
+                <img src="/assets/images/datos/5.png" alt="DataVendor" class="">
+                <img src="/assets/images/datos/6.png" alt="DataVendor" class="">
+                
+                <div class="user-stats" style="margin-top: 20px;">
+                    <a href="#" class="btn btn-contact">Contactar</a>
+                    <a href="#" class="btn btn-warning">Reportar</a>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Ventas recientes</h2>
+                <ul class="sales-list">
+                    <li class="sale-item">
+                        <div class="sale-title">[VENTA] Base de datos - 50M cuentas premium</div>
+                        <div class="sale-meta">
+                            <span>Hoy, 18:32</span>
+                            <span class="tag nuclear">Leaked</span>
+                            <span class="tag premium">Premium</span>
+                            <span>Subasta: $2.5 BTC</span>
+                        </div>
+                    </li>
+                    <li class="sale-item">
+                        <div class="sale-title">[VENTA] Combolist argentina</div>
+                        <div class="sale-meta">
+                            <span>05/07/2024</span>
+                            <span>3.8 BTC</span>
+                            <span>⭐ 5.0 (12 reviews)</span>
+                        </div>
+                    </li>
+                    <li class="sale-item">
+                        <div class="sale-title">[REPOST] db uruguay, brasil, chile </div>
+                        <div class="sale-meta">
+                            <span>02/07/2024</span>
+                            <span>8.5 BTC</span>
+                            <span>⭐ 4.5 (7 reviews)</span>
+                        </div>
+                    </li>
+            
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Reseñas</h2>
+                <div class="review">
+                    <div class="review-header">
+                        <strong>LeakFinder</strong> - ⭐⭐⭐⭐⭐ - <small>Hoy, 19:45</small>
+                    </div>
+                    <div class="review-content">
+                        "Mas información de la base de datos filtrada. Entrega rápida y segura. Muy recomendable."
+                    </div>
+                </div>
+                
+                <div class="review">
+                    <div class="review-header">
+                        <strong>PhantomSeller</strong> - ⭐⭐⭐⭐ - <small>06/07/2025</small>
+                    </div>
+                    <div class="review-content">
+                        "Se solicito una prueba de concepto y se entrego en termino."
+                    </div>
+                </div>
+                
+                <div class="review">
+                    <div class="review-header">
+                        <strong>PhantomSeller</strong> - ⭐ - <small>04/07/2024</small>
+                    </div>
+                    <div class="review-content">
+                        "info."
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
